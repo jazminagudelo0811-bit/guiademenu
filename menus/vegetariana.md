@@ -10,3 +10,6 @@ Opciones nutritivas sin carne.
 ## Bebidas Recomendadas
 - Jugo Verde
 - Agua Infusionada
+
+## Consejos
+- Balancear proteínas vegetales.
