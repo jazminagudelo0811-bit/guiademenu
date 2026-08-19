@@ -2,3 +2,7 @@
 
 ## Descripción
 Dulces y postres internacionales.
+
+## Platos Principales
+- Tiramisú Clásico
+- Volcán de Chocolate
