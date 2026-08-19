@@ -10,3 +10,6 @@ Dulces y postres internacionales.
 ## Bebidas Recomendadas
 - Café Espresso
 - Vino Dulce
+
+## Consejos
+- Servir a la temperatura ideal.
