@@ -6,3 +6,7 @@ Cocina basada en pasta fresca y albahaca.
 ## Platos Principales
 - Lasagna Bolognesa
 - Pizza Margherita
+
+## Bebidas Recomendadas
+- Vino Chianti
+- Limoncello
