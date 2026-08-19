@@ -6,3 +6,7 @@ Dulces y postres internacionales.
 ## Platos Principales
 - Tiramisú Clásico
 - Volcán de Chocolate
+
+## Bebidas Recomendadas
+- Café Espresso
+- Vino Dulce
